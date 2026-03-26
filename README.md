@@ -1,3 +1,6 @@
+Which technologies and tools you used?
+I used ReACT JS for frontend design.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
